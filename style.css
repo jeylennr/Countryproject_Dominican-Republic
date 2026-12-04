@@ -1,23 +1,23 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #fff5f5; /* Very soft light red background */
+  background-color: whitesmoke;
 }
 
-/* Top Red Banner */
+
 #banner {
-  background-color: #ce1126; /* Dominican flag red */
+  background-color: #ce1126; 
   color: white;
   text-align: center;
   padding: 30px 20px;
 }
 
-#banner h1 {
-  margin: 0;
+#banner h1{
+  margin: 1;
 }
 
-/* Darker Red Navigation Bar */
-nav {
+
+nav { 
   background-color:black;
   text-align: center;
   padding: 12px;
@@ -28,7 +28,7 @@ nav a {
   text-decoration: none;
   font-weight: bold;
   margin: 0 18px;
-  padding: 6px 12px;
+  padding: 10px 12px;
   border-radius: 4px;
 }
 
@@ -36,7 +36,6 @@ nav a:hover {
   background-color: #ce1126;
 }
 
-/* Main Content Box */
 #main {
   max-width: 800px;
   margin: 30px auto;
@@ -44,13 +43,4 @@ nav a:hover {
   padding: 25px;
   border-radius: 8px;
   border-top: 5px solid #ce1126;
-}
-css
-nav a {
-  border-right: 1px solid rgba(255, 255, 255, 0.4);
-  padding-right: 25px;
-}
-
-nav a:last-child {
-  border-right: none;
 }
