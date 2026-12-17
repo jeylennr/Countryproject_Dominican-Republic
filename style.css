@@ -28,7 +28,7 @@ nav a {
     margin: 0 18px;
     padding: 11px 12px;
     border-radius: 4px;
-    transition: background-color 0.3s;
+
 }
 
 nav a:hover {
@@ -43,7 +43,7 @@ nav a:hover {
     background-color: white;
     border-top: 4px solid #ce1126;
     border-radius: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+   
 }
 
 .main img {
@@ -78,9 +78,9 @@ nav {
   background-color: #ce1126;
   color: white;
   display: flex;
-  flex-direction: row; /* Forces items to sit side-by-side */
-  justify-content: space-between; /* Puts one flag on the left, title in middle, one flag on the right */
-  align-items: center; /* Lines them up evenly */
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center; 
   padding: 15px 40px;
 }
 
@@ -88,4 +88,141 @@ nav {
   width: 80px;
   height: auto;
   border: 2px solid white;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #222;
+}
+
+
+#banner {
+  background: linear-gradient(135deg, #ce1126, #9b0c1c);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+#banner h1 {
+  font-size: 2.2rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+  margin: 0;
+  text-align: center;
+}
+
+#banner img {
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+#banner img:hover {
+  transform: scale(1.05);
+}
+
+
+nav {
+  background-color: #111111;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  position: relative;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ce1126;
+}
+
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: #ce1126;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+
+.main {
+  background-color: white;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px 35px;
+  border-radius: 12px;
+  border-top: 5px solid #ce1126;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-top-color 0.3s ease;
+}
+
+.main:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  border-top-color: #002d62;
+}
+
+.main h2 {
+  color: #002d62;
+  margin-top: 0;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 10px;
+}
+
+.main h3 {
+  color: #ce1126;
+  margin-bottom: 5px;
+}
+
+.main p {
+  line-height: 1.6;
+  color: #444;
+}
+
+.main img {
+  display: block;
+  margin: 20px auto 5px auto;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+.main img:hover {
+  transform: scale(1.03);
+}
+
+/* Styled Footer matching the Dominican Flag colors */
+footer {
+  background-color: #002d62;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 5px solid #ce1126;
+  font-weight: 500;
 }
